@@ -45,11 +45,12 @@ This snippet shows how to quickly create and train a modular MLP on MNIST.
 This wiki is organized by package and functionality:
 
 1. **[MLPs](MLPs)** – Building networks, layers, trainers, optimizers, regularizations.  
-2. **[Matrices](Matrices)** – Core matrix classes, activation/weight/gradient matrices, and operations.  
-3. **[Functions](Functions)** – Activation, loss, and initialization functions.   
-4. **[Tests](Tests)** – Unit tests and performance benchmarks.  
-5. **[MNIST Dataset](MNIST)** – Loading and preprocessing the dataset.  
-6. **[Contributing](Contributing)** – Guidelines for extending the library and adding new features.  
+2. **[Trainers](MLPs)** – Build a "Trainer" object to specify how training should behave (Batch, Dataset, Optimizers...).
+3. **[Matrices](Matrices)** – Core matrix classes, activation/weight/gradient matrices, and operations.  
+4. **[Functions](Functions)** – Activation, loss, and initialization functions.   
+5. **[Tests](Tests)** – Unit tests and performance benchmarks.  
+6. **[MNIST Dataset](MNIST)** – Loading and preprocessing the dataset.  
+7. **[Contributing](Contributing)** – Guidelines for extending the library and adding new features.  
 
 ---
 
